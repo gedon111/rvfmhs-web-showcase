@@ -1,0 +1,15 @@
+node_modules/
+frontend/node_modules/
+backend/app/__pycache__/
+__pycache__/
+.env
+frontend/.vite/
+dist/
+frontend/dist/
+*.db
+!backend/rvfmhs_dev.db
+*.db-shm
+*.db-wal
+*.db-journal
+backend/data_imports/
+
